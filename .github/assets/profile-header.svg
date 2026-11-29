@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" fill="none">
+  <defs>
+    <linearGradient id="cyberLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00FFFF" />
+      <stop offset="55%" stop-color="#FF006E" />
+      <stop offset="100%" stop-color="#00FFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="bgGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00FFFF" stop-opacity="0.07" />
+      <stop offset="50%" stop-color="#050510" stop-opacity="0" />
+      <stop offset="100%" stop-color="#FF006E" stop-opacity="0.06" />
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00FFFF" stroke-width="0.6" stroke-opacity="0.07" />
+    </pattern>
+  </defs>
+
+  <!-- Base chamfered container -->
+  <path d="M 14 1 L 839 1 L 839 162 L 826 175 L 1 175 L 1 14 Z" fill="#050510" />
+  <path d="M 14 1 L 839 1 L 839 162 L 826 175 L 1 175 L 1 14 Z" fill="url(#bgGlow)" />
+  <path d="M 14 1 L 839 1 L 839 162 L 826 175 L 1 175 L 1 14 Z" fill="url(#grid)" />
+
+  <!-- Outer subtle frame -->
+  <path d="M 14 1 L 839 1 L 839 162 L 826 175 L 1 175 L 1 14 Z" stroke="#00FFFF" stroke-opacity="0.24" stroke-width="1" />
+
+  <!-- HUD Corner accents -->
+  <path d="M 1 26 L 1 14 L 14 1 L 28 1" stroke="#00FFFF" stroke-width="1.8" />
+  <path d="M 812 175 L 826 175 L 839 162 L 839 150" stroke="#FF006E" stroke-width="1.8" />
+  <path d="M 822 1 L 839 1 L 839 18" stroke="#00FFFF" stroke-opacity="0.45" stroke-width="1.2" />
+  <path d="M 1 158 L 1 175 L 18 175" stroke="#FF006E" stroke-opacity="0.45" stroke-width="1.2" />
+
+  <!-- Top terminal breadcrumb -->
+  <text x="34" y="34" fill="#00FFFF" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2.4">// ECHO009 // NODE_PROFILE</text>
+
+  <!-- Main Name -->
+  <text x="34" y="92" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="42" font-weight="800" letter-spacing="-0.5">Echo009</text>
+
+  <!-- Accent underline -->
+  <rect x="34" y="106" width="180" height="2" fill="url(#cyberLine)" />
+
+  <!-- Role Subtitle -->
+  <text x="34" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.2">Backend &amp; Full-Stack Engineer · AI Engineering &amp; Distributed Systems</text>
+
+  <!-- Vertical separator on right -->
+  <line x1="604" y1="44" x2="604" y2="140" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1" />
+
+  <!-- Right-hand minimal metadata -->
+  <text x="628" y="76" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2">SITE</text>
+  <text x="692" y="76" fill="#00FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">me.echo0.cn</text>
+
+  <text x="628" y="114" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2">FOCUS</text>
+  <text x="692" y="114" fill="#FF4D94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">AI · SYSTEMS</text>
+
+  <!-- Subtle bottom scan bar -->
+  <rect x="34" y="174" width="320" height="1" fill="url(#cyberLine)" opacity="0.6" />
+</svg>
