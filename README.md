@@ -1,17 +1,9 @@
-<a href="https://me.echo0.cn">
-  <img src="./.github/assets/profile-header.svg" width="100%" alt="Echo009 — Backend &amp; Full-Stack Engineer" />
-</a>
+<img src="./.github/assets/profile-header.svg" width="100%" alt="Battle for a better tomorrow." />
 
-### Focus
+### 🔭 Focus
 
 - Designing agentic coding workflows, custom skills & context engineering pipelines
 - Building pragmatic developer tooling, automation & verification systems
-
-### Capabilities
-
-- **AI Engineering** — Multi-agent orchestration, LLM toolchains & automated evaluation loops
-- **Distributed Systems** — High-concurrency backend architecture, async processing & reliability engineering
-- **Web & Tooling** — Static-first architecture, developer experience & interactive interfaces
 
 ---
 
@@ -25,4 +17,8 @@
 
 ---
 
-[Website](https://me.echo0.cn) · [Email](mailto:ech0.extreme@foxmail.com)
+### 📫 Reach me
+
+[Email](mailto:ech0.extreme@foxmail.com)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFFF,50:FF006E,100:7B2FFF&height=120&section=footer" alt="" />
