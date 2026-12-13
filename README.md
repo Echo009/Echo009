@@ -17,8 +17,4 @@
 
 ---
 
-### 📫 Reach me
-
-[Email](mailto:ech0.extreme@foxmail.com)
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFFF,50:FF006E,100:7B2FFF&height=120&section=footer" alt="" />
