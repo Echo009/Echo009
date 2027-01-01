@@ -1,63 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="376" viewBox="0 0 840 376" role="img" aria-labelledby="motto design build">
   <defs>
-    <linearGradient id="cyberLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00FFFF" />
-      <stop offset="55%" stop-color="#FF006E" />
-      <stop offset="100%" stop-color="#00FFFF" stop-opacity="0" />
+    <radialGradient id="night" cx="80%" cy="32%" r="66%">
+      <stop stop-color="#211750"/><stop offset="1" stop-color="#090c1f"/>
+    </radialGradient>
+    <linearGradient id="spectrum">
+      <stop stop-color="#4ce4ff" stop-opacity="0"/><stop offset=".24" stop-color="#49faff" stop-opacity=".36"/>
+      <stop offset=".46" stop-color="#36edff"/><stop offset=".68" stop-color="#9e7aff"/>
+      <stop offset=".92" stop-color="#ff71c9"/><stop offset="1" stop-color="#ff94b5"/>
     </linearGradient>
-    <linearGradient id="bgGlow" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#00FFFF" stop-opacity="0.07" />
-      <stop offset="50%" stop-color="#050510" stop-opacity="0" />
-      <stop offset="100%" stop-color="#FF006E" stop-opacity="0.06" />
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00FFFF" stroke-width="0.6" stroke-opacity="0.07" />
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".72" fill="#9faafa" opacity=".29"/>
     </pattern>
     <style>
-      .orbit { transform-origin: 720px 88px; animation: orbit-spin 9s linear infinite; }
-      @keyframes orbit-spin { to { transform: rotate(360deg); } }
-      @media (prefers-reduced-motion: reduce) { .orbit { animation: none; } }
+      text { font-family: 'Segoe UI', Arial, sans-serif; fill: #f8fbff; }
+      #motto { font-size: 49px; letter-spacing: -1.8px; font-weight: 700; }
+      .copy { font-size: 19px; text-anchor: middle; fill: #dce3fa; }
+      .verb { font-weight: 700; fill: #71efff; }
+      #build .verb, .compact text:last-child .verb { fill: #e9aaff; }
+      .compact { display: none; }
+      @media (max-width: 600px) {
+        .wide { display: none; }
+        .compact { display: inline; }
+        .copy { font-size: 31px; }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        #wave path { transform-origin: 630px 112px; animation: echo 5.6s ease-in-out infinite; }
+        #signal path { transform-origin: 53px 45px; animation: meter 2.8s ease-in-out infinite; }
+      }
+      /* 各条曲线错开 40 毫秒，第二次起伏减弱。 */
+      @keyframes echo {
+        0%, 100% { transform: scaleY(.76); }
+        24% { transform: translateY(-5px) scaleY(1.04) skewY(-3deg); }
+        47% { transform: translateY(10px) scaleY(.44) skewY(5deg); }
+        69% { transform: translateY(-3px) scaleY(.91) skewY(-2deg); }
+        85% { transform: translateY(4px) scaleY(.66); }
+      }
+      @keyframes meter {
+        0%, 100% { transform: scaleY(.68); }
+        35% { transform: scaleY(1.1); }
+        62% { transform: scaleY(.4); }
+        80% { transform: scaleY(.82); }
+      }
     </style>
   </defs>
-
-  <!-- Base chamfered container -->
-  <path d="M 14 1 L 839 1 L 839 162 L 826 175 L 1 175 L 1 14 Z" fill="#050510" />
-  <path d="M 14 1 L 839 1 L 839 162 L 826 175 L 1 175 L 1 14 Z" fill="url(#bgGlow)" />
-  <path d="M 14 1 L 839 1 L 839 162 L 826 175 L 1 175 L 1 14 Z" fill="url(#grid)" />
-
-  <!-- Outer subtle frame -->
-  <path d="M 14 1 L 839 1 L 839 162 L 826 175 L 1 175 L 1 14 Z" stroke="#00FFFF" stroke-opacity="0.24" stroke-width="1" />
-
-  <!-- HUD Corner accents -->
-  <path d="M 1 26 L 1 14 L 14 1 L 28 1" stroke="#00FFFF" stroke-width="1.8" />
-  <path d="M 812 175 L 826 175 L 839 162 L 839 150" stroke="#FF006E" stroke-width="1.8" />
-  <path d="M 822 1 L 839 1 L 839 18" stroke="#00FFFF" stroke-opacity="0.45" stroke-width="1.2" />
-  <path d="M 1 158 L 1 175 L 18 175" stroke="#FF006E" stroke-opacity="0.45" stroke-width="1.2" />
-
-  <!-- Top terminal breadcrumb -->
-  <text x="34" y="60" fill="#00FFFF" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.4">// NODE_PROFILE</text>
-
-  <!-- Main line: motto -->
-  <text x="34" y="110" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5">Battle for a better tomorrow.</text>
-
-  <!-- Accent underline -->
-  <rect x="34" y="124" width="180" height="2" fill="url(#cyberLine)" />
-
-  <!-- Vertical separator on right -->
-  <line x1="604" y1="44" x2="604" y2="132" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1" />
-
-  <!-- HUD reticle (decorative) -->
-  <circle cx="720" cy="88" r="34" stroke="#00FFFF" stroke-opacity="0.3" stroke-width="1" />
-  <circle cx="720" cy="88" r="20" stroke="#00FFFF" stroke-opacity="0.12" stroke-width="1" />
-  <g stroke="#00FFFF" stroke-opacity="0.6" stroke-width="1.2">
-    <line x1="720" y1="44" x2="720" y2="52" />
-    <line x1="720" y1="124" x2="720" y2="132" />
-    <line x1="676" y1="88" x2="684" y2="88" />
-    <line x1="756" y1="88" x2="764" y2="88" />
+  <rect width="840" height="376" fill="url(#night)"/>
+  <rect x="320" width="520" height="224" fill="url(#dots)"/>
+  <g transform="translate(197 10) scale(.775 .90)">
+    <g id="wave" fill="none" stroke="url(#spectrum)" stroke-width="1.25" opacity=".9">
+      <path style="animation-delay:0ms" d="M245 137 C360 195 355 260 460 124 S670 -80 875 165"/>
+      <path style="animation-delay:-40ms" d="M245 138.05 C360 191.5 359.38 255.5 464.38 122.75 S672.75 -68.75 875 161.2"/>
+      <path style="animation-delay:-80ms" d="M245 139.1 C360 188 363.75 251 468.75 121.5 S675.5 -57.5 875 157.4"/>
+      <path style="animation-delay:-120ms" d="M245 140.15 C360 184.5 368.13 246.5 473.13 120.25 S678.25 -46.25 875 153.6"/>
+      <path style="animation-delay:-160ms" d="M245 141.2 C360 181 372.5 242 477.5 119 S681 -35 875 149.8"/>
+      <path style="animation-delay:-200ms" d="M245 142.25 C360 177.5 376.88 237.5 481.88 117.75 S683.75 -23.75 875 146"/>
+      <path style="animation-delay:-240ms" d="M245 143.3 C360 174 381.25 233 486.25 116.5 S686.5 -12.5 875 142.2"/>
+      <path style="animation-delay:-280ms" d="M245 144.35 C360 170.5 385.63 228.5 490.63 115.25 S689.25 -1.25 875 138.4"/>
+      <path style="animation-delay:-320ms" d="M245 145.4 C360 167 390 224 495 114 S692 10 875 134.6"/>
+      <path style="animation-delay:-360ms" d="M245 146.45 C360 163.5 394.38 219.5 499.38 112.75 S694.75 21.25 875 130.8"/>
+      <path style="animation-delay:-400ms" d="M245 147.5 C360 160 398.75 215 503.75 111.5 S697.5 32.5 875 127"/>
+      <path style="animation-delay:-440ms" d="M245 148.55 C360 156.5 403.13 210.5 508.13 110.25 S700.25 43.75 875 123.2"/>
+      <path style="animation-delay:-480ms" d="M245 149.6 C360 153 407.5 206 512.5 109 S703 55 875 119.4"/>
+      <path style="animation-delay:-520ms" d="M245 150.65 C360 149.5 411.88 201.5 516.88 107.75 S705.75 66.25 875 115.6"/>
+      <path style="animation-delay:-560ms" d="M245 151.7 C360 146 416.25 197 521.25 106.5 S708.5 77.5 875 111.8"/>
+      <path style="animation-delay:-600ms" d="M245 152.75 C360 142.5 420.63 192.5 525.63 105.25 S711.25 88.75 875 108"/>
+      <path style="animation-delay:-640ms" d="M245 153.8 C360 139 425 188 530 104 S714 100 875 104.2"/>
+      <path style="animation-delay:-680ms" d="M245 154.85 C360 135.5 429.38 183.5 534.38 102.75 S716.75 111.25 875 100.4"/>
+      <path style="animation-delay:-720ms" d="M245 155.9 C360 132 433.75 179 538.75 101.5 S719.5 122.5 875 96.6"/>
+      <path style="animation-delay:-760ms" d="M245 156.95 C360 128.5 438.13 174.5 543.13 100.25 S722.25 133.75 875 92.8"/>
+      <path style="animation-delay:-800ms" d="M245 158 C360 125 442.5 170 547.5 99 S725 145 875 89"/>
+      <path style="animation-delay:-840ms" d="M245 159.05 C360 121.5 446.88 165.5 551.88 97.75 S727.75 156.25 875 85.2"/>
+      <path style="animation-delay:-880ms" d="M245 160.1 C360 118 451.25 161 556.25 96.5 S730.5 167.5 875 81.4"/>
+      <path style="animation-delay:-920ms" d="M245 161.15 C360 114.5 455.63 156.5 560.63 95.25 S733.25 178.75 875 77.6"/>
+      <path style="animation-delay:-960ms" d="M245 162.2 C360 111 460 152 565 94 S736 190 875 73.8"/>
+      <path style="animation-delay:-1000ms" d="M245 163.25 C360 107.5 464.38 147.5 569.38 92.75 S738.75 201.25 875 70"/>
+      <path style="animation-delay:-1040ms" d="M245 164.3 C360 104 468.75 143 573.75 91.5 S741.5 212.5 875 66.2"/>
+      <path style="animation-delay:-1080ms" d="M245 165.35 C360 100.5 473.13 138.5 578.13 90.25 S744.25 223.75 875 62.4"/>
+      <path style="animation-delay:-1120ms" d="M245 166.4 C360 97 477.5 134 582.5 89 S747 235 875 58.6"/>
+      <path style="animation-delay:-1160ms" d="M245 167.45 C360 93.5 481.88 129.5 586.88 87.75 S749.75 246.25 875 54.8"/>
+      <path style="animation-delay:-1200ms" d="M245 168.5 C360 90 486.25 125 591.25 86.5 S752.5 257.5 875 51"/>
+      <path style="animation-delay:-1240ms" d="M245 169.55 C360 86.5 490.63 120.5 595.63 85.25 S755.25 268.75 875 47.2"/>
+      <path style="animation-delay:-1280ms" d="M245 170.6 C360 83 495 116 600 84 S758 280 875 43.4"/>
+      <path style="animation-delay:-1320ms" d="M245 171.65 C360 79.5 499.38 111.5 604.38 82.75 S760.75 291.25 875 39.6"/>
+      <path style="animation-delay:-1360ms" d="M245 172.7 C360 76 503.75 107 608.75 81.5 S763.5 302.5 875 35.8"/>
+      <path style="animation-delay:-1400ms" d="M245 173.75 C360 72.5 508.13 102.5 613.13 80.25 S766.25 313.75 875 32"/>
+      <path style="animation-delay:-1440ms" d="M245 174.8 C360 69 512.5 98 617.5 79 S769 325 875 28.2"/>
+      <path style="animation-delay:-1480ms" d="M245 175.85 C360 65.5 516.88 93.5 621.88 77.75 S771.75 336.25 875 24.4"/>
+      <path style="animation-delay:-1520ms" d="M245 176.9 C360 62 521.25 89 626.25 76.5 S774.5 347.5 875 20.6"/>
+      <path style="animation-delay:-1560ms" d="M245 177.95 C360 58.5 525.63 84.5 630.63 75.25 S777.25 358.75 875 16.8"/>
+      <path style="animation-delay:-1600ms" d="M245 179 C360 55 530 80 635 74 S780 370 875 13"/>
+    </g>
   </g>
-  <circle class="orbit" cx="720" cy="88" r="34" stroke="#FF006E" stroke-width="2" stroke-dasharray="60 154" stroke-linecap="round" />
-  <circle cx="720" cy="88" r="2.5" fill="#FF006E" />
-
-  <!-- Subtle bottom scan bar -->
-  <rect x="34" y="174" width="320" height="1" fill="url(#cyberLine)" opacity="0.6" />
+  <path stroke="#a1f8ff" opacity=".68" d="M419 34h10m-5-5v10M772 190h10m-5-5v10M689 33h6m-3-3v6"/>
+  <g id="signal" stroke="#6bf4ff" stroke-width="3" stroke-linecap="round">
+    <path d="M38 43v4M62 36v18"/><path style="animation-delay:-.4s" d="M44 37v16M56 40v10"/>
+    <path style="animation-delay:-.8s" d="M50 33v24M68 42v6"/>
+  </g>
+  <text id="motto" x="36" y="116">Battle for a <tspan x="36" dy="54">better tomorrow.</tspan></text>
+  <g class="copy wide">
+    <text id="design" x="420" y="278"><tspan class="verb">Designing</tspan> agentic coding workflows, custom skills &amp; context engineering pipelines</text>
+    <text id="build" x="420" y="316"><tspan class="verb">Building</tspan> pragmatic developer tooling, automation &amp; verification systems</text>
+  </g>
+  <g class="copy compact">
+    <text x="420" y="238"><tspan class="verb">Designing</tspan> agentic coding workflows,<tspan x="420" dy="33">custom skills &amp; context engineering pipelines</tspan></text>
+    <text x="420" y="316"><tspan class="verb">Building</tspan> pragmatic developer tooling,<tspan x="420" dy="33">automation &amp; verification systems</tspan></text>
+  </g>
 </svg>
